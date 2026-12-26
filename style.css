@@ -1,0 +1,116 @@
+
+/* General page styling */
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f1f5f9;
+    margin: 0;
+    padding: 40px 15px;
+}
+
+/* Main container */
+
+.container {
+    max-width: 600px;
+    margin: auto;
+    background-color: rgb(235, 227, 227);
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px #00000015;
+}
+
+/* Heading */
+
+h1 {
+    text-align: center;
+    color: #243b53;
+    font-size: 28px;
+    font-weight: bold;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-style: italic;
+
+}
+
+p {
+    text-align: center;
+    color: #52606d;
+}
+
+/* Form labels */
+
+label {
+    display: block;
+    margin-top: 18px;
+    font-weight: bold;
+    color: #334155;
+}
+
+/* Input fields */
+
+input,
+textarea {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 12px;
+    margin-top: 8px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    font-size: 15px;
+    background-color: #f8fafc;
+}
+
+textarea {
+    min-height: 110px;
+    resize: vertical;
+}
+
+/* Submit button */
+
+button {
+    width: 100%;
+    padding: 13px;
+    margin-top: 20px;
+    background-color: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #1d4ed8;
+}
+
+button:disabled {
+    background-color: #94a3b8;
+    cursor: not-allowed;
+}
+
+/* Status message */
+
+#status {
+    margin-top: 15px;
+    text-align: center;
+    color: #334155;
+}
+
+/* Answer section */
+
+.answer-box {
+    display: none;
+    margin-top: 25px;
+    padding: 18px;
+    background-color: #eff6ff;
+    border-radius: 8px;
+    line-height: 1.6;
+}
+
+.answer-box h3 {
+    color: #1d4ed8;
+}
+
+#answer {
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+}
